@@ -1,0 +1,8 @@
+# ignore json files
+*.json
+
+# standard ignore
+*.o
+*.out
+*~
+.DS_Store
