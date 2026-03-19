@@ -1,8 +1,2 @@
-# ignore json files
+README.md
 *.json
-
-# standard ignore
-*.o
-*.out
-*~
-.DS_Store
